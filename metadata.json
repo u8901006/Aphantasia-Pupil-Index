@@ -1,0 +1,7 @@
+{
+  "name": "Aphantasia Pupil Index",
+  "description": "A webcam-based replication of the Kay et al. (2022) study measuring pupillary light response during visual imagery to detect aphantasia.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
